@@ -1,6 +1,7 @@
 ---
 title: "BST260 Final Project Proposal"
 author: "Xinyi Wang"
+bibliography: refs.bib
 ---
 
 Dear BST260 Teaching Team, Fall 2026,
@@ -10,6 +11,8 @@ I plan to write two vignettes using CDC datasets introduced in BST260 and distri
 ## Vignette 1 — Outbreak size in drinking water and treated recreational water
 
 **Research question.** Among reported waterborne outbreaks, which exposure group has larger typical outbreaks, and in which group do the largest outbreaks account for a greater share of reported illnesses?
+
+In CDC surveillance for 2015–2020, one drinking-water outbreak accounted for about one-third of reported illnesses in that category [@Kunz2024]. CDC also documented thousands of illnesses from outbreaks associated with treated recreational water during 2015–2019 [@Hlavsa2021]. These reports motivate comparing both the typical outbreak size and the share of illnesses concentrated in the largest outbreaks in each exposure group.
 
 I will use `waterborne`, the package snapshot of records from the [CDC National Outbreak Reporting System](https://data.cdc.gov/api/v3/views/5xkq-dg7x/query.json). I will convert the list to an outbreak-level table, keep records with water as the primary transmission mode, and compare outbreaks labeled exclusively as drinking water or treated recreational water. I will convert reported illness counts to numbers and document exclusions for mixed exposure categories and missing or invalid counts.
 
@@ -21,6 +24,8 @@ Differences in detection and reporting may affect which outbreaks appear in the 
 
 **Research question.** How much do the ten jurisdictions with the highest age-adjusted homicide death rates in 2024 overlap with the ten that experienced the largest increases from 2019 to 2024?
 
+National age-adjusted homicide death rates rose from 2019 to 2021 and then fell through 2023 [@Curtin2025]. This rise and subsequent decline motivate examining annual trajectories in selected jurisdictions alongside the comparison of current rates and changes between 2019 and 2024.
+
 I will use `cdcmurd`, the package snapshot of the [CDC/NCHS homicide mortality tables](https://www.cdc.gov/nchs/state-stats/deaths/homicide.html), which includes the 50 states and Washington, D.C. I will check for duplicate jurisdiction-year records and missing rates, pair each jurisdiction's 2019 and 2024 observations, and calculate the change in deaths per 100,000 as the 2024 rate minus the 2019 rate.
 
 I will summarize the distributions of the 2024 rates and the paired changes with medians and interquartile ranges. I will compare the two top-ten lists, include ties at either cutoff, and report the overlap. A labeled scatterplot of 2024 rate against change since 2019 will show jurisdictions that stand out on one or both measures. For selected jurisdictions that appear in only one group, I will plot annual rates from 2019 through 2024 to show whether the endpoint comparison reflects a sustained rise, a temporary spike, or a high rate that was already present in 2019.
@@ -28,6 +33,11 @@ I will summarize the distributions of the 2024 rates and the paired changes with
 I will report death counts alongside rates for highlighted jurisdictions because rates based on few deaths can fluctuate substantially. The analysis will describe changes over time without attributing them to a particular policy or event.
 
 Both vignettes will document the data sources and cleaning decisions and present their findings and limitations on my pkgdown site.
+
+## References
+
+::: {#refs}
+:::
 
 ## AI use
 

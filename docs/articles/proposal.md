@@ -14,6 +14,14 @@ homicide death rates also experienced the largest recent increases.
 exposure group has larger typical outbreaks, and in which group do the
 largest outbreaks account for a greater share of reported illnesses?
 
+In CDC surveillance for 2015–2020, one drinking-water outbreak accounted
+for about one-third of reported illnesses in that category ([Kunz et al.
+2024](#ref-Kunz2024)). CDC also documented thousands of illnesses from
+outbreaks associated with treated recreational water during 2015–2019
+([Hlavsa et al. 2021](#ref-Hlavsa2021)). These reports motivate
+comparing both the typical outbreak size and the share of illnesses
+concentrated in the largest outbreaks in each exposure group.
+
 I will use `waterborne`, the package snapshot of records from the [CDC
 National Outbreak Reporting
 System](https://data.cdc.gov/api/v3/views/5xkq-dg7x/query.json). I will
@@ -45,6 +53,12 @@ individual illness risk.
 highest age-adjusted homicide death rates in 2024 overlap with the ten
 that experienced the largest increases from 2019 to 2024?
 
+National age-adjusted homicide death rates rose from 2019 to 2021 and
+then fell through 2023 ([Curtin 2025](#ref-Curtin2025)). This rise and
+subsequent decline motivate examining annual trajectories in selected
+jurisdictions alongside the comparison of current rates and changes
+between 2019 and 2024.
+
 I will use `cdcmurd`, the package snapshot of the [CDC/NCHS homicide
 mortality
 tables](https://www.cdc.gov/nchs/state-stats/deaths/homicide.html),
@@ -70,6 +84,24 @@ particular policy or event.
 
 Both vignettes will document the data sources and cleaning decisions and
 present their findings and limitations on my pkgdown site.
+
+## References
+
+Curtin, Sally C. 2025. “Trends in Death Rates for Leading Methods of
+Injury: United States, 2003–2023.” NCHS Data Brief 526. National Center
+for Health Statistics. <https://doi.org/10.15620/cdc/174582>.
+
+Hlavsa, Michele C., Samaria K. Aluko, Allison D. Miller, John Person,
+Megan E. Gerdes, Sooji Lee, Joseph P. Laco, Elizabeth J. Hannapel, and
+Vincent R. Hill. 2021. “Outbreaks Associated with Treated Recreational
+Water—United States, 2015–2019.” *MMWR Morbidity and Mortality Weekly
+Report* 70 (20): 733–38. <https://doi.org/10.15585/mmwr.mm7020a1>.
+
+Kunz, Jasen M., Hannah Lawinger, Shanna Miko, Megan Gerdes, Muhammad
+Thuneibat, Elizabeth Hannapel, and Virginia A. Roberts. 2024.
+“Surveillance of Waterborne Disease Outbreaks Associated with Drinking
+Water—United States, 2015–2020.” *MMWR Surveillance Summaries* 73
+(SS-1): 1–23. <https://doi.org/10.15585/mmwr.ss7301a1>.
 
 ## AI use
 
