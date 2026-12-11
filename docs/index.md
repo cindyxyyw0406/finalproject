@@ -1,17 +1,28 @@
-# finalproject
+# BST260 Final Project: Waterborne Outbreaks and Homicide Mortality
 
-Instructions and template for projects for 2026 HSPH BST260
+This project uses two CDC datasets distributed with the `finalproject` R
+package. The analyses ask how much a summary changes when the focus
+shifts from a typical outcome to extreme events or to change over time.
 
-Your project will be a working GitHub pages site that presents your
-interpretation of features of public health datasets.
+## Waterborne outbreak size
 
-Please see
-[instructions](https://vjcitn.github.io/bst260project-template/articles/instructions.html)
-to set up the infrastructure for your project and to learn about
-available datasets
+Across 1,256 drinking-water outbreaks and 1,085 treated
+recreational-water outbreaks, the median outbreak involved **14 versus 8
+illnesses**. The largest 10% accounted for **94.4% versus 76.7%** of
+illnesses. Removing the largest outbreak in each group narrowed the gap.
+The median was higher for treated recreational water when both groups
+were restricted to 2015–2019.
 
-Please see [project suggestion
-text](https://vjcitn.github.io/bst260project-template/articles/stubs.html)
-for some suggestions of how you might proceed with project work on
-selected datasets. More content will be added to this page in the near
-future.
+## Homicide mortality across jurisdictions
+
+The project compares age-adjusted homicide death rates in 2024 with
+changes from 2019. **Five jurisdictions** appeared in both rankings:
+D.C., Georgia, Mississippi, New Mexico, and Tennessee. The high-rate
+list contained 10 jurisdictions and the increase list contained 15 after
+ties were included. Annual trajectories show how a small net change can
+conceal a substantial rise and subsequent decline.
+
+On the pkgdown site, the **Articles** menu includes the original
+proposal and both analyses, with expandable R code, figures, data
+sources, and interpretation. The analyses are descriptive and use the
+packaged snapshots.

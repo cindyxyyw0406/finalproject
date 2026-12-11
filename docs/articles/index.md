@@ -2,9 +2,9 @@
 
 ### All vignettes
 
-- [Instructions for BST260 projects,
-  2026](https://cindyxyyw0406.github.io/finalproject/articles/instructions.md):
+- [Which jurisdictions had high homicide rates or large
+  increases?](https://cindyxyyw0406.github.io/finalproject/articles/homicide-rates.md):
 - [BST260 Final Project
   Proposal](https://cindyxyyw0406.github.io/finalproject/articles/proposal.md):
-- [Stubs for BST260 projects,
-  2026](https://cindyxyyw0406.github.io/finalproject/articles/stubs.md):
+- [How large are reported waterborne
+  outbreaks?](https://cindyxyyw0406.github.io/finalproject/articles/waterborne-outbreaks.md):

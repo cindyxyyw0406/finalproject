@@ -35,9 +35,9 @@
 <li class="nav-item dropdown">
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
-<li><a class="dropdown-item" href="articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
+<li><a class="dropdown-item" href="articles/homicide-rates.html">Which jurisdictions had high homicide rates or large increases?</a></li>
     <li><a class="dropdown-item" href="articles/proposal.html">BST260 Final Project Proposal</a></li>
-    <li><a class="dropdown-item" href="articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
+    <li><a class="dropdown-item" href="articles/waterborne-outbreaks.html">How large are reported waterborne outbreaks?</a></li>
   </ul>
 </li>
       </ul>
@@ -54,12 +54,20 @@
 </nav><div class="container template-home">
 <div class="row">
   <main id="main" class="col-md-9"><div class="section level1">
-<div class="page-header"><h1 id="finalproject">finalproject<a class="anchor" aria-label="anchor" href="#finalproject"></a>
+<div class="page-header"><h1 id="bst260-final-project-waterborne-outbreaks-and-homicide-mortality">BST260 Final Project: Waterborne Outbreaks and Homicide Mortality<a class="anchor" aria-label="anchor" href="#bst260-final-project-waterborne-outbreaks-and-homicide-mortality"></a>
 </h1></div>
-<p>Instructions and template for projects for 2026 HSPH BST260</p>
-<p>Your project will be a working GitHub pages site that presents your interpretation of features of public health datasets.</p>
-<p>Please see <a href="https://vjcitn.github.io/bst260project-template/articles/instructions.html" class="external-link">instructions</a> to set up the infrastructure for your project and to learn about available datasets</p>
-<p>Please see <a href="https://vjcitn.github.io/bst260project-template/articles/stubs.html" class="external-link">project suggestion text</a> for some suggestions of how you might proceed with project work on selected datasets. More content will be added to this page in the near future.</p>
+<p>This project uses two CDC datasets distributed with the <code>finalproject</code> R package. The analyses ask how much a summary changes when the focus shifts from a typical outcome to extreme events or to change over time.</p>
+<div class="section level2">
+<h2 id="waterborne-outbreak-size">Waterborne outbreak size<a class="anchor" aria-label="anchor" href="#waterborne-outbreak-size"></a>
+</h2>
+<p>Across 1,256 drinking-water outbreaks and 1,085 treated recreational-water outbreaks, the median outbreak involved <strong>14 versus 8 illnesses</strong>. The largest 10% accounted for <strong>94.4% versus 76.7%</strong> of illnesses. Removing the largest outbreak in each group narrowed the gap. The median was higher for treated recreational water when both groups were restricted to 2015–2019.</p>
+</div>
+<div class="section level2">
+<h2 id="homicide-mortality-across-jurisdictions">Homicide mortality across jurisdictions<a class="anchor" aria-label="anchor" href="#homicide-mortality-across-jurisdictions"></a>
+</h2>
+<p>The project compares age-adjusted homicide death rates in 2024 with changes from 2019. <strong>Five jurisdictions</strong> appeared in both rankings: D.C., Georgia, Mississippi, New Mexico, and Tennessee. The high-rate list contained 10 jurisdictions and the increase list contained 15 after ties were included. Annual trajectories show how a small net change can conceal a substantial rise and subsequent decline.</p>
+<p>On the pkgdown site, the <strong>Articles</strong> menu includes the original proposal and both analyses, with expandable R code, figures, data sources, and interpretation. The analyses are descriptive and use the packaged snapshots.</p>
+</div>
 </div>
   </main><aside class="col-md-3"><div class="links">
 <h2 data-toc-skip>Links</h2>

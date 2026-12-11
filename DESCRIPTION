@@ -10,7 +10,7 @@ Description: This package contains data and analyses for the BST260 final
     project. It uses descriptive statistics to explore public datasets.
     The accompanying articles document the data sources, methods, and findings.
 Depends: R (>= 4.5.0)
-Suggests: knitr, testthat, rmarkdown, pkgdown
+Suggests: ggplot2, knitr, pkgdown, quarto, rmarkdown, testthat
 License: Artistic-2.0
 VignetteBuilder: quarto
 Encoding: UTF-8
