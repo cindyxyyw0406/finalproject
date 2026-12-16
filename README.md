@@ -8,6 +8,8 @@ This project uses two CDC datasets distributed with the `finalproject` R package
 
 Across 1,256 drinking-water outbreaks and 1,085 treated recreational-water outbreaks, the median outbreak involved **14 versus 8 illnesses**. The largest 10% accounted for **94.4% versus 76.7%** of illnesses. Removing the largest outbreak in each group narrowed the gap. The median was higher for treated recreational water when both groups were restricted to 2015–2019.
 
+![Illnesses per reported outbreak on a log scale. Drinking-water outbreaks had a higher median and a wider middle range than treated recreational-water outbreaks.](man/figures/waterborne-outbreak-size.png)
+
 [Read the waterborne outbreak analysis](https://cindyxyyw0406.github.io/finalproject/articles/waterborne-outbreaks.html) · [CDC National Outbreak Reporting System data](https://data.cdc.gov/d/5xkq-dg7x)
 
 ## Homicide mortality across jurisdictions

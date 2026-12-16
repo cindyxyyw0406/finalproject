@@ -15,6 +15,15 @@ illnesses. Removing the largest outbreak in each group narrowed the gap.
 The median was higher for treated recreational water when both groups
 were restricted to 2015–2019.
 
+![Illnesses per reported outbreak on a log scale. Drinking-water
+outbreaks had a higher median and a wider middle range than treated
+recreational-water
+outbreaks.](reference/figures/waterborne-outbreak-size.png)
+
+Illnesses per reported outbreak on a log scale. Drinking-water outbreaks
+had a higher median and a wider middle range than treated
+recreational-water outbreaks.
+
 [Read the waterborne outbreak
 analysis](https://cindyxyyw0406.github.io/finalproject/articles/waterborne-outbreaks.html)
 · [CDC National Outbreak Reporting System
