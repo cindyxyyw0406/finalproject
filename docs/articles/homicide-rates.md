@@ -25,6 +25,11 @@ national rate rose from 2019 to 2021 and fell through 2023, making
 annual rates helpful for interpreting the endpoint comparison ([Curtin
 2025](#ref-Curtin2025)).
 
+I used the age adjustment already applied by CDC to compare
+jurisdictions with different age distributions. The rankings use those
+published rates directly, with no additional adjustment for jurisdiction
+characteristics.
+
 I checked for duplicate jurisdiction-years and missing rates over
 2019–2024. The rate list uses all jurisdictions with a 2024 rate. The
 change list uses complete 2019–2024 pairs. I subtracted the 2019 rate
@@ -111,10 +116,13 @@ jurisdictions.
 The median 2024 rate was 5.6 per 100,000, and the median change was +0.3
 per 100,000. The cutoff was 9.0 for 2024 rates and +0.8 for changes. Six
 jurisdictions tied at the change cutoff, expanding the increase list to
-15. Five jurisdictions appeared in both lists. Mississippi had the
-largest increase (+4.3), and D.C. had the highest 2024 rate (23.3).
-South Dakota had the second-largest increase (+3.0) and a 2024 rate of
-6.6, below the high-rate cutoff.
+15. Five jurisdictions appeared in both lists: half of the 10 with the
+highest 2024 rates also ranked among the largest increases, and
+one-third of the 15 with the largest increases also ranked among the
+highest 2024 rates. Mississippi had the largest increase (+4.3), and
+D.C. had the highest 2024 rate (23.3). South Dakota had the
+second-largest increase (+3.0) and a 2024 rate of 6.6, below the
+high-rate cutoff.
 
 Show R code
 

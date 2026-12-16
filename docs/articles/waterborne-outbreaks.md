@@ -23,6 +23,11 @@ et al. 2024](#ref-Kunz2024); [Hlavsa et al. 2021](#ref-Hlavsa2021)). I
 compare both exposure groups using the same definitions of outbreak size
 and illness concentration.
 
+The full-period comparison uses unadjusted outbreak counts within each
+exposure group. Restricting both groups to 2015–2019 checks how
+sensitive the comparison is to the choice of years. Differences in
+reporting practices across settings may still affect the comparison.
+
 Each row is one outbreak record. I kept rows with water as the primary
 transmission mode and required an exact match to one of the two exposure
 labels. I treated semicolon-separated labels as mixed exposures and
@@ -203,11 +208,14 @@ time window.
 
 Within 2015–2019, treated recreational water had the larger median (5
 versus 3). Drinking water still had the higher top-10% illness share
-(71.6% versus 63.9%). The results describe outcomes among reported
-outbreaks. Surveillance and reporting practices can differ over time and
-across settings, and the snapshot does not give the number of people
-exposed. The comparison therefore cannot estimate an individual’s risk
-from either exposure.
+(71.6% versus 63.9%). Which group had the larger typical outbreak
+depended on the years included, while the largest outbreaks accounted
+for a greater share of drinking-water illnesses in both time windows.
+
+The results describe outcomes among reported outbreaks. Surveillance and
+reporting practices can differ over time and across settings, and the
+snapshot does not give the number of people exposed. The comparison
+therefore cannot estimate an individual’s risk from either exposure.
 
 ## References
 

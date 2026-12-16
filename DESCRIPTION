@@ -14,7 +14,7 @@ Suggests: ggplot2, knitr, pkgdown, quarto, rmarkdown, testthat
 License: Artistic-2.0
 VignetteBuilder: quarto
 Encoding: UTF-8
-URL: URL: https://github.com/cindyxyyw0406/finalproject, https://cindyxyyw0406.github.io/finalproject/
+URL: https://github.com/cindyxyyw0406/finalproject, https://cindyxyyw0406.github.io/finalproject/
 BugReports: https://github.com/cindyxyyw0406/finalproject/issues
 Config/roxygen2/version: 8.1.1
 Roxygen: list(markdown=TRUE)
